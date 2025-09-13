@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Happy Birthday Ragini Yadav!</title>
+    <link rel="stylesheet" href="bdy.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #fceabb, #f8b500);
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 1rem;
+        }
+        
+        header {
+            text-align: center;
+            color: #fff;
+            text-shadow: 2px 2px 4px #00000088;
+            margin-bottom: 2rem;
+        }
+        
+        header h1 {
+            font-size: 3.5rem;
+            margin: 0;
+        }
+        
+        header p {
+            font-size: 1.5rem;
+            margin-top: 0.5rem;
+        }
+        /* Balloons */
+        
+        .balloons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 1rem;
+        }
+        
+        .balloon {
+            width: 80px;
+            height: 120px;
+            background: radial-gradient(circle at 30% 30%, #ff5f6d, #ffc371);
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            position: relative;
+            animation: float 4s ease-in-out infinite;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            user-select: none;
+        }
+        
+        .balloon:nth-child(2) {
+            background: radial-gradient(circle at 30% 30%, #24c6dc, #514a9d);
+            animation-delay: 1s;
+        }
+        
+        .balloon:nth-child(3) {
+            background: radial-gradient(circle at 30% 30%, #ff9a9e, #fad0c4);
+            animation-delay: 2s;
+        }
+        
+        .balloon::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            width: 2px;
+            height: 20px;
+            background: #555;
+            transform: translateX(-50%);
+        }
+        
+        @keyframes float {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+        /* Cake Container */
+        
+        .cake-container {
+            position: relative;
+            width: 200px;
+            height: 180px;
+            margin-bottom: 3rem;
+        }
+        /* Cake base */
+        
+        .cake {
+            position: absolute;
+            bottom: 0;
+            width: 200px;
+            height: 120px;
+            background: linear-gradient(135deg, #f8b500, #fceabb);
+            border-radius: 0 0 30px 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            border: 3px solid #d18c00;
+        }
+        /* Cake top layer */
+        
+        .cake-top {
+            position: absolute;
+            bottom: 120px;
+            left: 20px;
+            width: 160px;
+            height: 40px;
+            background: linear-gradient(135deg, #ff6f91, #ff9a9e);
+            border-radius: 20px 20px 0 0;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+            border: 2px solid #d14a5a;
+        }
+        /* Candles */
+        
+        .candles {
+            position: absolute;
+            bottom: 160px;
+            left: 50%;
+            width: 160px;
+            height: 40px;
+            transform: translateX(-50%);
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+        
+        .candle {
+            position: relative;
+            width: 12px;
+            height: 40px;
+            background: linear-gradient(180deg, #fff, #f0e68c);
+            border-radius: 3px;
+            box-shadow: inset 0 0 5px #ccc;
+        }
+        /* Flame */
+        
+        .flame {
+            position: absolute;
+            top: -18px;
+            left: 50%;
+            width: 14px;
+            height: 24px;
+            background: radial-gradient(circle at 50% 50%, #ffec99 40%, #ffb347 70%, transparent 90%);
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            transform: translateX(-50%) rotate(15deg);
+            filter: drop-shadow(0 0 2px #ffb347);
+            animation: flicker 1.2s infinite alternate;
+            pointer-events: none;
+            z-index: 10;
+        }
+        
+        .flame::before {
+            content: '';
+            position: absolute;
+            top: 6px;
+            left: 50%;
+            width: 6px;
+            height: 12px;
+            background: radial-gradient(circle at 50% 50%, #fffacd 40%, #ffb347 80%);
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            transform: translateX(-50%) rotate(-10deg);
+            filter: drop-shadow(0 0 1px #ffb347);
+        }
+        
+        @keyframes flicker {
+            0% {
+                transform: translateX(-50%) rotate(15deg) scale(1);
+                opacity: 1;
+                filter: drop-shadow(0 0 2px #ffb347);
+            }
+            100% {
+                transform: translateX(-50%) rotate(10deg) scale(1.1);
+                opacity: 0.8;
+                filter: drop-shadow(0 0 6px #ffb347);
+            }
+        }
+        /* Game Section */
+        
+        section.game {
+            max-width: 600px;
+            width: 100%;
+            background: #fff;
+            border-radius: 12px;
+            padding: 1rem 1.5rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        section.game h2 {
+            font-family: 'Arial Black', Gadget, sans-serif;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+        
+        .game-instructions {
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            color: #555;
+        }
+        
+        .game-area {
+            position: relative;
+            height: 250px;
+            background: linear-gradient(to top, #a0e9fd, #ffffff);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: inset 0 0 10px #87ceeb;
+            user-select: none;
+        }
+        
+        .game-balloon {
+            position: absolute;
+            width: 60px;
+            height: 90px;
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            animation: floatUp linear forwards;
+        }
+        
+        .game-balloon::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            width: 2px;
+            height: 15px;
+            background: #555;
+            transform: translateX(-50%);
+        }
+        
+        @keyframes floatUp {
+            from {
+                bottom: -100px;
+                opacity: 1;
+            }
+            to {
+                bottom: 260px;
+                opacity: 0;
+            }
+        }
+        
+        .scoreboard {
+            font-size: 1.2rem;
+            margin-top: 1rem;
+            font-weight: bold;
+            color: #333;
+        }
+        /* Pop animation */
+        
+        .pop {
+            animation: popAnim 0.3s forwards;
+        }
+        
+        @keyframes popAnim {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: scale(1.5);
+                opacity: 0;
+            }
+        }
+        /* Responsive */
+        
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2.5rem;
+            }
+            section.photos,
+            section.game {
+                padding: 1rem;
+            }
+            .cake-container {
+                width: 150px;
+                height: 135px;
+            }
+            .cake {
+                width: 150px;
+                height: 90px;
+                border-radius: 0 0 22px 22px;
+            }
+            .cake-top {
+                width: 120px;
+                height: 30px;
+                bottom: 90px;
+                left: 15px;
+                border-radius: 15px 15px 0 0;
+            }
+            .candles {
+                width: 120px;
+                height: 30px;
+                bottom: 120px;
+            }
+            .candle {
+                width: 10px;
+                height: 30px;
+            }
+            .flame {
+                width: 10px;
+                height: 18px;
+                top: -14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <section class="countdown" aria-label="Birthday Countdown">
+        <h2>🎂 Countdown to Ragini behan ka Birthday 🎂</h2>
+        <p id="countdownTimer">Loading...</p>
+    </section>
+
+    <style>
+        section.countdown {
+            max-width: 600px;
+            width: 100%;
+            background: #fff;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 2rem auto;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        section.countdown h2 {
+            color: #ff4081;
+            margin-bottom: 1rem;
+        }
+        
+        #countdownTimer {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+
+    <script>
+        // Set the target date (25 Sept 2025 00:00:00)
+        const targetDate = new Date("September 25, 2025 00:00:00").getTime();
+
+        const countdownEl = document.getElementById("countdownTimer");
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            if (distance < 0) {
+                countdownEl.textContent = "🎉 Happy Birthday Ragini didi ! 🎉";
+                clearInterval(timer);
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor(
+                (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+            );
+            const minutes = Math.floor(
+                (distance % (1000 * 60 * 60)) / (1000 * 60)
+            );
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            countdownEl.textContent =
+                days + "d " + hours + "h " + minutes + "m " + seconds + "s ";
+        }
+
+        const timer = setInterval(updateCountdown, 1000);
+        updateCountdown(); // initial call
+    </script>
+
+    <header>
+        <h1>Happy Birthday Ragini didi !</h1>
+        <p>Wishing you a day filled with happiness and a year filled with joy!</p>
+    </header>
+
+    <div class="balloons" aria-label="Floating balloons">
+        <div class="balloon" title="Balloon 1"></div>
+        <div class="balloon" title="Balloon 2"></div>
+        <div class="balloon" title="Balloon 3"></div>
+    </div>
+
+    <div class="cake-container" aria-label="Birthday cake with candles">
+        <div class="candles">
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+        </div>
+        <div class="cake-top"></div>
+        <div class="cake"></div>
+    </div>
+    <section class="surprise" aria-label="Surprise birthday message">
+        <h2>🎁 Surprise Message 🎁</h2>
+        <p>Click the button below to reveal a special message for Ragini!</p>
+        <button id="surpriseBtn">Open Surprise</button>
+        <div id="hiddenMessage" class="hidden-message">💖 Dear Ragini didi, You are the sweetest person in our life. May your smile always shine, and may this year bring you endless happiness, love, and success! 🎂✨ — With love 💕 i miss you didi
+        </div>
+    </section>
+
+    <style>
+        section.surprise {
+            max-width: 600px;
+            background: #fff;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 2rem auto;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        section.surprise h2 {
+            color: #ff4081;
+            margin-bottom: 1rem;
+        }
+        
+        #surpriseBtn {
+            background: #ff4081;
+            color: white;
+            border: none;
+            padding: 0.7rem 1.5rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        
+        #surpriseBtn:hover {
+            background: #e91e63;
+        }
+        
+        .hidden-message {
+            margin-top: 1rem;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #333;
+            display: none;
+            background: #ffe6f0;
+            padding: 1rem;
+            border-radius: 10px;
+            box-shadow: inset 0 0 10px rgba(255, 64, 129, 0.2);
+            animation: fadeIn 1.2s ease forwards;
+            white-space: pre-line;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        /* Confetti */
+        
+        .confetti {
+            position: absolute;
+            width: 8px;
+            height: 12px;
+            top: -20px;
+            opacity: 0.9;
+            animation: fall linear forwards;
+        }
+        
+        @keyframes fall {
+            to {
+                transform: translateY(600px) rotate(720deg);
+                opacity: 0;
+            }
+        }
+    </style>
+
+    <script>
+        document.getElementById("surpriseBtn").addEventListener("click", function() {
+            const msg = document.getElementById("hiddenMessage");
+            msg.style.display = "block";
+            launchConfetti();
+        });
+
+        function launchConfetti() {
+            const container = document.querySelector(".surprise");
+            for (let i = 0; i < 60; i++) {
+                const confetti = document.createElement("div");
+                confetti.classList.add("confetti");
+                confetti.style.left = Math.random() * 100 + "%";
+                confetti.style.backgroundColor = getRandomColor();
+                confetti.style.animationDuration = (2 + Math.random() * 3) + "s";
+                container.appendChild(confetti);
+
+                // remove after animation ends
+                setTimeout(() => confetti.remove(), 4000);
+            }
+        }
+
+        function getRandomColor() {
+            const colors = ["#ff4081", "#ffeb3b", "#4caf50", "#2196f3", "#ff5722", "#9c27b0"];
+            return colors[Math.floor(Math.random() * colors.length)];
+        }
+    </script>
+
+
+
+
+    </div>
+    </section>
+
+    <section class="game" aria-label="Birthday balloon popping game">
+        <h2>Pop the Balloons Game!</h2>
+        <p class="game-instructions">Click on the balloons before they float away! Score as many pops as you can.</p>
+        <div class="game-area" id="gameArea" aria-live="polite" aria-atomic="true"></div>
+        <div class="scoreboard" id="scoreboard">Score: 0</div>
+    </section>
+
+    <script>
+        const gameArea = document.getElementById('gameArea');
+        const scoreboard = document.getElementById('scoreboard');
+        let score = 0;
+        let balloonId = 0;
+        const balloonColors = [
+            'radial-gradient(circle at 30% 30%, #ff5f6d, #ffc371)',
+            'radial-gradient(circle at 30% 30%, #24c6dc, #514a9d)',
+            'radial-gradient(circle at 30% 30%, #ff9a9e, #fad0c4)',
+            'radial-gradient(circle at 30% 30%, #7de2d1, #b9b6e5)',
+            'radial-gradient(circle at 30% 30%, #fbc7a4, #f8b500)'
+        ];
+
+        function createBalloon() {
+            const balloon = document.createElement('div');
+            balloon.classList.add('game-balloon');
+            balloon.style.background = balloonColors[Math.floor(Math.random() * balloonColors.length)];
+            balloon.style.left = Math.random() * (gameArea.clientWidth - 60) + 'px';
+            balloon.style.animationDuration = (4 + Math.random() * 3) + 's';
+            balloon.id = 'balloon-' + balloonId++;
+            gameArea.appendChild(balloon);
+
+            balloon.addEventListener('click', () => {
+                popBalloon(balloon);
+            });
+
+            balloon.addEventListener('animationend', () => {
+                // Remove balloon when animation ends (floats away)
+                if (gameArea.contains(balloon)) {
+                    gameArea.removeChild(balloon);
+                }
+            });
+        }
+
+        function popBalloon(balloon) {
+            balloon.removeEventListener('click', () => {});
+            balloon.classList.add('pop');
+            score++;
+            scoreboard.textContent = 'Score: ' + score;
+            setTimeout(() => {
+                if (gameArea.contains(balloon)) {
+                    gameArea.removeChild(balloon);
+                }
+            }, 300);
+        }
+
+        // Create balloons at intervals
+        setInterval(() => {
+            if (gameArea.childElementCount < 7) {
+                createBalloon();
+            }
+        }, 800);
+    </script>
+    <section class="quiz" aria-label="Birthday quiz">
+        <h2>🎉 Fun Birthday Quiz 🎉</h2>
+        <p class="quiz-intro">Answer these fun questions about Ragini!</p>
+
+        <form id="quizForm">
+            <div class="quiz-question">
+                <p>1. tum apna birthday pe sabse jada kisko miss karogi ?</p>
+                <label><input type="radio" name="q1" value="a">vikash</label><br>
+                <label><input type="radio" name="q1" value="b">Gift From Vikash</label><br>
+                <label><input type="radio" name="q1" value="c">your Schools Friends</label>
+            </div>
+
+            <div class="quiz-question">
+                <p>2. Which food does Ragini love the most?</p>
+                <label><input type="radio" name="q2" value="a">Dairy milk</label><br>
+                <label><input type="radio" name="q2" value="b">Sewa kunj Chowmin</label><br>
+                <label><input type="radio" name="q2" value="c"> Momos</label><br>
+                <label><input type="radio" name="q2" value="c"> Pani puri free ka </label>
+
+            </div>
+
+            <div class="quiz-question">
+                <p>3. What makes Ragini happiest?</p>
+                <label><input type="radio" name="q3" value="a"> Use phone and Sleep</label><br>
+                <label><input type="radio" name="q3" value="b">Watch shows </label><br>
+                <label><input type="radio" name="q3" value="c"> Teaching</label><br>
+                <label><input type="radio" name="q3" value="d"> Eating</label>
+            </div>
+
+            <div class="quiz-question">
+                <p>4.rang rang aapko konsa pasand rang bolo na? </p>
+                <label><input type="radio" name="q4" value="a">Blue</label><br>
+                <label><input type="radio" name="q4" value="b">Pink</label><br>
+                <label><input type="radio" name="q4" value="c">Yellow</label><br>
+                <label><input type="radio" name="q4" value="d"> black</label>
+            </div>
+
+            <div class="quiz-question">
+                <p>5. Agar Ragini ko ek hi cheez gift karni हो, तो सबसे perfect क्या होगा?</p>
+                <label><input type="radio" name="q5" value="a"> 100kg Dairy milk Chocolate 🍫</label><br>
+                <label><input type="radio" name="q5" value="b"> Duniya ki saari Khushiya 💕</label><br>
+                <label><input type="radio" name="q5" value="c">  Uakse bestfriends ka takla wale filter phots🤣</label><br>
+                <label><input type="radio" name="q5" value="d"> iphone 15 promax</label>
+            </div>
+
+
+
+            <button type="button" onclick="checkQuiz()">Submit Answers</button>
+        </form>
+
+        <div id="quizResult" class="quiz-result"></div>
+    </section>
+
+    <style>
+        section.quiz {
+            max-width: 600px;
+            width: 100%;
+            background: #fff;
+            border-radius: 12px;
+            padding: 1rem 1.5rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            text-align: left;
+            margin-bottom: 3rem;
+        }
+        
+        section.quiz h2 {
+            text-align: center;
+            color: #ff4081;
+            margin-bottom: 1rem;
+        }
+        
+        .quiz-question {
+            margin-bottom: 1rem;
+        }
+        
+        .quiz-result {
+            margin-top: 1rem;
+            font-weight: bold;
+            color: #333;
+            text-align: center;
+        }
+        
+        button {
+            display: block;
+            margin: 1rem auto 0;
+            padding: 0.5rem 1rem;
+            font-size: 1rem;
+            border: none;
+            border-radius: 8px;
+            background: #ff4081;
+            color: #fff;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        
+        button:hover {
+            background: #e91e63;
+        }
+    </style>
+
+    <script>
+        function checkQuiz() {
+            let score = 0;
+            const answers = {
+                q1: "a",
+                q2: "a",
+                q3: "a",
+                q4: "b",
+                q5: "c"
+            }; // Correct answers
+            const form = document.getElementById("quizForm");
+            for (let q in answers) {
+                const selected = form.querySelector(`input[name="${q}"]:checked`);
+                if (selected && selected.value === answers[q]) {
+                    score++;
+                }
+            }
+            document.getElementById("quizResult").textContent =
+                "You got " + score + " out of " + Object.keys(answers).length + " correct! 🎉";
+        }
+    </script>
+    <!-- Birthday Music -->
+    <audio id="birthdayMusic" autoplay loop>
+  <source src="happy-birthday.mp3" type="audio/mpeg">
+</audio>
+
+    <style>
+        /* Music control button */
+        
+        #musicBtn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #ff4081;
+            color: white;
+            border: none;
+            padding: 0.7rem 1.2rem;
+            border-radius: 50px;
+            font-size: 1rem;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            transition: 0.3s;
+        }
+        
+        #musicBtn:hover {
+            background: #e91e63;
+        }
+    </style>
+
+    <!-- Button to play/pause music -->
+    <button id="musicBtn">🔊 Pause Music</button>
+
+    <script>
+        const music = document.getElementById("birthdayMusic");
+        const btn = document.getElementById("musicBtn");
+
+        btn.addEventListener("click", () => {
+            if (music.paused) {
+                music.play();
+                btn.textContent = "🔊 Pause Music";
+            } else {
+                music.pause();
+                btn.textContent = "▶️ Play Music";
+            }
+        });
+    </script>
+
+
+
+
+
+
+</body>
+<footer>Made with ❤️ by Vikash for Ragini didi 🎂</footer>
+
+</html>
